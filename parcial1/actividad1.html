@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actividad 01 | CNO IV Portafolio</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .report-section { margin-bottom: 30px; }
+        .report-text { font-size: 1.05rem; line-height: 1.6; color: var(--text-light); opacity: 0.9; }
+        .report-text strong { color: var(--accent); }
+        .report-list { margin-left: 20px; margin-bottom: 15px; }
+        .report-list li { margin-bottom: 10px; font-size: 1.05rem; line-height: 1.5; }
+        .pdf-container {
+            width: 100%;
+            height: 700px;
+            border: 2px solid var(--accent);
+            border-radius: 8px;
+            margin-top: 15px;
+            background-color: #1a222c;
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">
+                <span class="logo-icon pulse">🛡️</span>
+                <h2>CNO IV PORTAFOLIO</h2>
+            </div>
+            <nav class="nav-menu">
+                <a href="../index.html"><span class="nav-dot"></span>01. INICIO</a>
+                <a href="index.html" class="active"><span class="nav-dot"></span>02. PARCIAL 1</a>
+                <a href="../parcial2/index.html"><span class="nav-dot"></span>03. PARCIAL 2</a>
+                <a href="../parcial3/index.html"><span class="nav-dot"></span>04. PARCIAL 3</a>
+                <a href="../halloffame/index.html" style="color: #ffcc00; margin-top: 15px; border-top: 1px solid rgba(255,204,0,0.3); padding-top: 15px;"><span class="nav-dot"></span>🏆 ROAD TO HALL OF FAME</a>
+            </nav>
+            <div class="system-status">
+                <p>STATUS: <span class="text-green blink">SECURE</span></p>
+            </div>
+        </aside>
+
+        <!-- Contenido Principal -->
+        <main class="main-content">
+            <header class="topbar">
+                <a href="index.html" class="back-btn">&lt; VOLVER AL PARCIAL 1</a>
+                <div class="user-info"><span>OP: sys_d3im0s</span></div>
+            </header>
+
+            <div class="grid-container" style="display: block;">
+
+                <!-- Encabezado -->
+                <div class="card fade-in report-section" style="border-left: 3px solid var(--accent);">
+                    <div class="card-title" style="font-size: 1.5rem;">&gt; ACTIVIDAD 01: ANÁLISIS EN GRUPO DE UN CIBERATAQUE REAL Y SU IMPACTO EMPRESARIAL</div>
+                    <div class="card-content" style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 20px;">
+                        <div style="flex: 1; min-width: 260px;">
+                            <ul class="report-list" style="list-style-type: none; margin-left: 0;">
+                                <li><strong>Bloque:</strong> Parcial 1 — Seguridad Informática (CNO IV)</li>
+                                <li><strong>Objetivo:</strong> Analizar un incidente real de ciberseguridad, sus vectores de ataque, consecuencias operativas/financieras y medidas de mitigación para la continuidad del negocio.</li>
+                            </ul>
+                        </div>
+                        <a href="../pdf/Actividad01.pdf" download="Actividad01.pdf" class="back-btn" style="font-size: 0.9rem; border: 1px solid #ffcc00; padding: 10px 20px; background: rgba(255, 204, 0, 0.1); color: #ffcc00;">
+                            [ ↓ ] DESCARGAR REPORTE EN PDF
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Visor PDF -->
+                <div class="card fade-in report-section" style="animation-delay: 0.1s;">
+                    <div class="card-title">1. DOCUMENTO ENTREGABLE (PDF)</div>
+                    <div class="card-content">
+                        <iframe src="../pdf/Actividad01.pdf" class="pdf-container" title="Actividad 01 PDF"></iframe>
+                    </div>
+                </div>
+
+            </div>
+
+            <footer class="soc-footer fade-in" style="margin-top: 20px;">
+                <p> PARCIAL 1 | © 2026 Angel Acuña | CNO IV</p>
+            </footer>
+        </main>
+    </div>
+    <script src="../js/script.js"></script>
+</body>
+</html>
