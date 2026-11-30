@@ -82,9 +82,9 @@
                     <div class="card-content" style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 20px;">
                         <div>
                             <ul class="report-list" style="list-style-type: none; margin-left: 0;">
-                                <li><strong>Herramienta:</strong> FTK Imager (AccessData)[cite: 193]</li>
-                                <li><strong>Caso:</strong> InfoCrim-01_07.11.2026 (Análisis de incidente de fraude bancario)[cite: 196, 200]</li>
-                                <li><strong>Objetivo:</strong> Adquisición de evidencia mediante imagen forense bit a bit (Raw/dd) para garantizar la preservación inalterada de los datos y asegurar la cadena de custodia[cite: 193, 195, 198].</li>
+                                <li><strong>Herramienta:</strong> FTK Imager (AccessData)</li>
+                                <li><strong>Caso:</strong> InfoCrim-01_07.11.2026 (Análisis de incidente de fraude bancario)</li>
+                                <li><strong>Objetivo:</strong> Adquisición de evidencia mediante imagen forense bit a bit (Raw/dd) para garantizar la preservación inalterada de los datos y asegurar la cadena de custodia.</li>
                             </ul>
                         </div>
                         <div>
@@ -106,29 +106,29 @@
                             <div class="info-card">
                                 <h4 style="color: var(--accent); margin-bottom: 10px;">> Drive Geometry</h4>
                                 <ul class="report-list" style="margin-left: 0; list-style-type: none; font-size: 0.9rem;">
-                                    <li><strong>Cylinders:</strong> 1,912[cite: 200]</li>
-                                    <li><strong>Tracks per Cylinder:</strong> 255[cite: 200]</li>
-                                    <li><strong>Sectors per Track:</strong> 63[cite: 200]</li>
-                                    <li><strong>Bytes per Sector:</strong> 512[cite: 200]</li>
-                                    <li><strong>Sector Count:</strong> 30,720,000[cite: 200]</li>
+                                    <li><strong>Cylinders:</strong> 1,912</li>
+                                    <li><strong>Tracks per Cylinder:</strong> 255</li>
+                                    <li><strong>Sectors per Track:</strong> 63</li>
+                                    <li><strong>Bytes per Sector:</strong> 512</li>
+                                    <li><strong>Sector Count:</strong> 30,720,000</li>
                                 </ul>
                             </div>
                             <div class="info-card">
                                 <h4 style="color: var(--accent); margin-bottom: 10px;">> Physical Drive Info</h4>
                                 <ul class="report-list" style="margin-left: 0; list-style-type: none; font-size: 0.9rem;">
-                                    <li><strong>Model:</strong> Generic Flash Disk USB Device[cite: 200]</li>
-                                    <li><strong>Serial Number:</strong> 48021510[cite: 200]</li>
-                                    <li><strong>Interface:</strong> USB[cite: 200]</li>
-                                    <li><strong>Size:</strong> 15000 MB[cite: 200]</li>
+                                    <li><strong>Model:</strong> Generic Flash Disk USB Device</li>
+                                    <li><strong>Serial Number:</strong> 48021510</li>
+                                    <li><strong>Interface:</strong> USB</li>
+                                    <li><strong>Size:</strong> 15000 MB</li>
                                 </ul>
                             </div>
                             <div class="info-card">
                                 <h4 style="color: var(--accent); margin-bottom: 10px;">> Cronometraje Operativo</h4>
                                 <ul class="report-list" style="margin-left: 0; list-style-type: none; font-size: 0.9rem;">
-                                    <li><strong>Inicio:</strong> Sat Nov 7 12:01:47 2026[cite: 198, 200]</li>
-                                    <li><strong>Fin (Adquisición):</strong> Sat Nov 7 12:11:17 2026[cite: 198, 200]</li>
-                                    <li><strong>Tiempo transcurrido:</strong> 9 minutos y 30 segundos[cite: 198]</li>
-                                    <li><strong>Fin (Verificación):</strong> Sat Nov 7 12:12:12 2026[cite: 200]</li>
+                                    <li><strong>Inicio:</strong> Sat Nov 7 12:01:47 2026</li>
+                                    <li><strong>Fin (Adquisición):</strong> Sat Nov 7 12:11:17 2026</li>
+                                    <li><strong>Tiempo transcurrido:</strong> 9 minutos y 30 segundos</li>
+                                    <li><strong>Fin (Verificación):</strong> Sat Nov 7 12:12:12 2026</li>
                                 </ul>
                             </div>
                         </div>
@@ -139,7 +139,7 @@
                 <div class="card fade-in report-section" style="animation-delay: 0.2s;">
                     <div class="card-title">2. RESULTADOS DE INTEGRIDAD (HASHES) Y ESTRUCTURA DE IMAGEN</div>
                     <div class="card-content">
-                        <p class="report-text">Se generaron <strong>11 archivos</strong> en total (10 fragmentos de 1500 MB y 1 archivo de texto con el log de FTK Imager)[cite: 198]. La integridad de la copia bit a bit (formato Raw/dd) se verificó contra la memoria original utilizando los algoritmos criptográficos MD5 y SHA-1, validando el proceso exitosamente[cite: 198, 200].</p>
+                        <p class="report-text">Se generaron <strong>11 archivos</strong> en total (10 fragmentos de 1500 MB y 1 archivo de texto con el log de FTK Imager). La integridad de la copia bit a bit (formato Raw/dd) se verificó contra la memoria original utilizando los algoritmos criptográficos MD5 y SHA-1, validando el proceso exitosamente.</p>
                         
                         <div class="code-block" style="margin-top: 15px;">
 [Computed Hashes]
@@ -160,9 +160,9 @@ SHA1 checksum:   6c7fefd40ad57f4804395ea5fad7cef1acda5396 : verified
                     <div class="card-title">3. ANÁLISIS DE FORMATOS DE ADQUISICIÓN FORENSE</div>
                     <div class="card-content">
                         <ul class="report-list">
-                            <li><strong>Formato Raw (dd):</strong> Es una copia exacta bit a bit de la memoria o dispositivo sin ningún tipo de compresión ni datos o metadatos integrados dentro del propio archivo contenedor[cite: 198].</li>
-                            <li><strong>Formato E01 (EnCase Evidence):</strong> A diferencia del Raw, este encapsula la copia bit a bit e integra los metadatos de la investigación (hashes, examinador, notas, número de caso) dentro del mismo archivo, además de ofrecer compresión[cite: 198]. Creado por Guidance Software, es el estándar más utilizado en la industria y en entornos Windows[cite: 198].</li>
-                            <li><strong>Formato SMART:</strong> Al igual que el E01, encapsula metadatos junto con la imagen. Sin embargo, su origen y entorno son distintos: fue diseñado por ASR Data específicamente para entornos de análisis forense en sistemas Linux[cite: 198].</li>
+                            <li><strong>Formato Raw (dd):</strong> Es una copia exacta bit a bit de la memoria o dispositivo sin ningún tipo de compresión ni datos o metadatos integrados dentro del propio archivo contenedor.</li>
+                            <li><strong>Formato E01 (EnCase Evidence):</strong> A diferencia del Raw, este encapsula la copia bit a bit e integra los metadatos de la investigación (hashes, examinador, notas, número de caso) dentro del mismo archivo, además de ofrecer compresión. Creado por Guidance Software, es el estándar más utilizado en la industria y en entornos Windows.</li>
+                            <li><strong>Formato SMART:</strong> Al igual que el E01, encapsula metadatos junto con la imagen. Sin embargo, su origen y entorno son distintos: fue diseñado por ASR Data específicamente para entornos de análisis forense en sistemas Linux.</li>
                         </ul>
                     </div>
                 </div>
