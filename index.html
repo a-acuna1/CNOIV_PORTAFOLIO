@@ -8,6 +8,31 @@
     <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
     <!-- Incluir Chart.js para el gráfico de Radar -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        .topbar-nav {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        .topbar-link {
+            text-decoration: none;
+            color: #ffcc00;
+            border: 1px solid #ffcc00;
+            background: rgba(255, 204, 0, 0.12);
+            padding: 6px 14px;
+            border-radius: 4px;
+            font-weight: 700;
+            font-size: 0.9rem;
+            letter-spacing: 0.5px;
+            transition: all 0.25s ease;
+        }
+        .topbar-link:hover {
+            background: #ffcc00;
+            color: #0b0f14;
+            box-shadow: 0 0 12px rgba(255, 204, 0, 0.45);
+        }
+    </style>
 </head>
 <body>
     <div class="dashboard">
@@ -19,6 +44,7 @@
             </div>
             <nav class="nav-menu">
                 <a href="#" class="active"><span class="nav-dot"></span>01. INICIO</a>
+                <a href="indice.html" style="color: #ffcc00;"><span class="nav-dot"></span>📑 ÍNDICE-PORTAFOLIO</a>
                 <a href="parcial1/index.html"><span class="nav-dot"></span>02. PARCIAL 1</a>
                 <a href="parcial2/index.html"><span class="nav-dot"></span>03. PARCIAL 2</a>
                 <a href="parcial3/index.html"><span class="nav-dot"></span>04. PARCIAL 3</a>
@@ -35,8 +61,11 @@
         <main class="main-content">
             <header class="topbar">
                 <h1 id="typewriter-title">PANEL DE CONTROL</h1>
-                <div class="user-info">
-                    <span>OP: sys_d3im05</span>
+                <div class="topbar-nav">
+                    <a href="indice.html" class="topbar-link">📑 Índice-Portafolio</a>
+                    <div class="user-info">
+                        <span>OP: sys_d3im05</span>
+                    </div>
                 </div>
             </header>
 
@@ -77,8 +106,8 @@
                         <div class="profile-text">
                             <p>Ingeniería en Tecnologías de la Información (ITI).</p>
                             <ul class="skill-list">
-                                <li>> Ciberseguridad & CTFs</li>
-                                <li>> Redes & Networking (CCNA)</li>
+                                <li>> Ciberseguridad &amp; CTFs</li>
+                                <li>> Redes &amp; Networking (CCNA)</li>
                                 <li>> Servidores e Infraestructura</li>
                                 <li>> Respuesta a Incidentes</li>
                             </ul>
